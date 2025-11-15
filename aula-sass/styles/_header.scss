@@ -1,0 +1,19 @@
+@mixin flexcenter($direction, $bg) {    /*conceito de função*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: $direction;
+    background: $bg;
+}
+
+header {     /*conceito de agrupamento*/
+    @include flexcenter(row, rgb(151, 151, 212));
+    color: white;
+    button {
+        background: $secondary;
+        &:hover {
+            background: rgb(212, 188, 235);
+        }
+    }
+}

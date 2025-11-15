@@ -1,0 +1,10 @@
+@import './variaveis';
+@import './header';
+
+.contato{
+    @include flexcenter(column, rgb(212, 188, 235));
+    @extend header;
+}
+
+
+

@@ -1,0 +1,28 @@
+@charset "UTF-8";
+/*conceito de variaveis*/
+header, .contato { /*conceito de agrupamento*/
+  /*conceito de função*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: row;
+  background: rgb(151, 151, 212);
+  color: white;
+}
+header button, .contato button {
+  background: rgb(170, 236, 192);
+}
+header button:hover, .contato button:hover {
+  background: rgb(212, 188, 235);
+}
+
+.contato {
+  /*conceito de função*/
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  background: rgb(212, 188, 235);
+}/*# sourceMappingURL=index.css.map */
