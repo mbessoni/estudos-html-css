@@ -1,0 +1,73 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+.header{
+    background: green;
+    padding: 80px;
+    text-align: center;
+    color: white;
+}
+
+.navbar{
+    display: flex;
+    justify-content: center;
+    background: black;
+}
+
+.navbar a{
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+    text-align: center;
+}
+
+.navbar a:hover{
+    background: gray;
+    color: black;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 600px){
+    .navbar{
+        flex-direction: column;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*.flex-pai{
+    background: blueviolet;
+    height: 600px;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.flex-pai div{
+    flex-grow: 1;
+    background: white;
+    border: 2px solid black;
+    margin: 5px;
+    padding: 10px;
+    text-align: center;
+}
+*/

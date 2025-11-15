@@ -1,0 +1,20 @@
+p{
+    text-align: center;
+    text-align: justify;
+    text-align: left;
+    text-align: initial;
+    text-decoration: none; /*usa pra tirar a linha dos links em textos*/
+    text-decoration: overline; /*linha sobre o texto*/
+    text-decoration: line-through; /*efeito riscado*/
+    text-decoration: underline; /*sublinhado*/
+    text-transform: lowercase; /*minusculo*/
+    text-transform: uppercase; /*todas maiusculas*/
+    text-transform: capitalize; /*primeira letra maiuscula*/
+    text-indent: 60px; /*para fazer um paragrafo*/
+    letter-spacing: 5px; /*utiliza para separar as letras*/
+    line-height: 0.8; /*espaçamento das linhas*/
+    word-spacing: 15px; /* espaçamento entre palavras*/
+    direction: rtl;
+    direction: ltr;
+    unicode-bidi: bidi-override; /*iversão de palavras*/
+}

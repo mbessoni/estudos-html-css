@@ -1,0 +1,14 @@
+#gradient {
+    background: linear-gradient(to right, #ff7e5f, #feb47b, blue);
+}
+
+#gradient2 {
+    background: linear-gradient(45deg, #43cea2, #185a9d);
+}
+
+#gradient3 {
+    background: radial-gradient(circle, #ff512f, #dd2476);
+}
+
+/*top, bottom, left, right, to top, to bottom, to left, to right*/
+/*degrees: 0deg (top), 90deg (right), 180deg (bottom), 270deg (left)*/

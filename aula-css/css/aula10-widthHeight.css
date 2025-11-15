@@ -1,0 +1,6 @@
+
+.teste{
+    width: 300px; /*altura*/
+    height: 150px; /*largura*/
+    max-width: 800px; /*para determinar a largura maxima*/
+}

@@ -1,0 +1,70 @@
+/* Entre o seletor simples e a classe, a classe tem mais especificidade */
+
+.red{
+    background: red;
+}
+
+/* Entre o seletor de ID e a classe, o ID tem mais especificidade */
+#red{
+    background: red;
+}
+
+/* Entre dois seletores de ID, o que estiver por último no código tem mais especificidade */
+#blue{
+    background: blue;
+}
+
+#red{
+    background: red;
+}
+
+/* Entre dois seletores de classe, o que estiver por último no código tem mais especificidade */
+.green{
+    background: green;
+}
+
+.red{
+    background: red;
+}
+
+/* Entre dois seletores simples, o que estiver por último no código tem mais especificidade */
+div{
+    background: yellow;
+}
+
+p{
+    background: pink;
+}
+
+div{
+    background: lightgray;
+}
+
+/* Entre um seletor de ID e um seletor simples, o ID tem mais especificidade */
+#yellow{
+    background: yellow;
+}
+div{
+    background: lightgray;
+}
+/* Entre um seletor de ID e um seletor de classe, o ID tem mais especificidade */
+#yellow{
+    background: yellow;
+}
+.green{
+    background: green;
+}
+/* Entre dois seletores compostos, o que tiver mais especificidade ganha */
+div.red{
+    background: red;
+}
+#blue.green{
+    background: blue;
+}
+
+/*
+id
+tag.class
+.classe
+tag
+*/

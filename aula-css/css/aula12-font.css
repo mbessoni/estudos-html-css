@@ -1,0 +1,15 @@
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif; /*familia da fonte*/
+    font-size: 20px; /*tamanho da fonte*/
+    font-style: italic;
+    font-style: oblique;
+    font-weight: bold; /*determina a grossura da font, pode usar por px tb*/
+}
+
+/*para usar fontes externas usa o google fontes e incorpora no texto usando o import
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Alumni+Sans+Pinstripe:ital@0;1&display=swap');
+</style>
+
+lembrar de trocar na tag correspondente a font-family, exemplo da fonte importada font-family: "Alumni Sans Pinstripe", sans-serif;
+*/

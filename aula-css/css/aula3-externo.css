@@ -1,0 +1,46 @@
+/*
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exemplo de CSS Externo</title>
+
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h1>Bem-vindo ao meu site!</h1>
+  <p>Este parágrafo está estilizado com um arquivo CSS externo.</p>
+  <button>Clique aqui</button>
+</body>
+</html>
+
+body {
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+h1 {
+  color: #2a4d9b;
+  text-align: center;
+}
+
+p {
+  color: #555;
+  font-size: 18px;
+  text-align: justify;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #388E3C;
+}

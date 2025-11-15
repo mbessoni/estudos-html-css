@@ -1,0 +1,33 @@
+h1{
+    text-shadow: 2px 2px 5px red;
+    box-shadow: 4px 4px 10px white;
+}
+
+p{
+    text-shadow: 1px 1px 3px blue;
+    box-shadow: 2px 2px 5px gray;
+}
+
+div{
+    text-shadow: 3px 3px 7px green;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.19);
+    background: gray;
+    width: 40%;
+    height: 300px;
+}
+
+/*text-shadow: deslocamentoX deslocamentoY desfoque cor*/
+/*box-shadow: deslocamentoX deslocamentoY desfoque cor*/
+/*Exemplo de text-shadow com múltiplas sombras*/
+h2{
+    text-shadow: 2px 2px 5px red, -2px -2px 5px blue;
+}
+/*Exemplo de box-shadow com múltiplas sombras*/
+h3{
+    box-shadow: 4px 4px 10px white, -4px -4px 10px black;
+}
+
+/*Você pode ajustar os valores de deslocamento, desfoque e cor conforme necessário*/
+/*text-shadow e box-shadow podem aceitar múltiplas sombras separadas por vírgulas*/
+/*Isso permite criar efeitos mais complexos e interessantes*/
+

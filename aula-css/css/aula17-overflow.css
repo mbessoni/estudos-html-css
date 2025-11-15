@@ -1,0 +1,29 @@
+.exemplo{
+    background: rgb(173, 173, 173);
+    color: black;
+    height: 150px;
+    overflow: auto; /*As barras de rolagem só aparecem quando o conteúdo ultrapassa os limites*/
+    width: 120px;
+}
+
+body{
+    overflow: hidden; /*O conteúdo que ultrapassa os limites é cortado (não aparece)*/
+}
+
+div {
+  width: 200px;
+  height: 100px;
+  overflow: visible; /*conteudo fica visivel para "fora" da caixa*/
+  border: 2px solid #000;
+}
+
+div {
+  width: 200px;
+  height: 100px;
+  overflow: scroll; /*O conteúdo é cortado, mas aparecem barras de rolagem sempre, mesmo que não sejam necessárias*/
+  border: 2px solid #000;
+}
+
+/*overflow-x: scroll; só rolagem horizontal */
+/*overflow-y: hidden; corta no eixo vertical */
+/*overflow só funciona se o elemento tiver dimensões definidas (ex: width e/ou height)*/

@@ -1,0 +1,9 @@
+img {
+  float: none;
+}
+
+
+/*left	Flutua o elemento para a esquerda.
+right	Flutua o elemento para a direita.
+none	(padrão) — o elemento não flutua.
+inline-start / inline-end	(novos valores, dependem da direção do texto, ex: RTL ou LTR)*/

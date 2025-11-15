@@ -1,0 +1,14 @@
+#meuid {
+    background: red;
+}
+
+.minhaclasse {
+    background: blue;
+}
+
+h1 {
+    background: green !important;
+}
+
+/*Importante sempre ganha, independente da especificidade dos seletores*/
+/*Em boas práticas, evite usar o !important, pois pode dificultar a manutenção do código CSS*/

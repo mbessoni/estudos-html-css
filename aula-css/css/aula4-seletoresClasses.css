@@ -1,0 +1,16 @@
+
+p.destaque { /*seletor de tag*/
+  background-color: yellow;
+}
+
+.destaque { /*classe*/
+  color: red;
+  font-weight: bold;
+}
+
+#titulo { /*id*/
+  text-align: center;
+  color: darkblue;
+}
+
+

@@ -1,0 +1,27 @@
+/*
+Tags com comportamento padrão de display block.
+<div>
+<h1> a <h6>
+<p>
+<form>
+<head>
+<section>
+
+display inline
+<a>
+<span>
+<img>
+
+*/
+
+.borda{
+    border: 1px solid red;
+}
+
+p{ /*mudando de padrão*/
+    display: inline;
+}
+
+h1{
+    display: inline;
+}
